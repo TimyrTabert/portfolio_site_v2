@@ -1,0 +1,25 @@
+:root {
+    --bg: #d8d8d8;
+    --text: #000000;
+    --header: #ffffff;
+    --footer: #ffffff;
+    --card: #f7f7f7;
+    --link: #000000;
+    --container: #ffffff;
+}
+
+body.dark {
+    --bg: #121212;
+    --text: #ffffff;
+    --header: #000000;
+    --footer: #000000;
+    --card: #1e1e1e;
+    --link: #ffffff;
+    --container: #000000;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
